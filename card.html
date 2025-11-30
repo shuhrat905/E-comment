@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/card.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+      <div class="top-bar">
+    <div class="containerk">
+      <div class="top-left">
+      </div>
+
+      <div class="top-center">
+        Summer Sale for All Swim Suits And Free Express Delivery — <span class="promo-link">ShopNow</span>
+      </div>
+
+      <div class="top-right">
+        <select class="lang-select">
+          <option>English</option>
+          <option>Uzbek</option>
+          <option>Русский</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+    <!-- header qismi boshlanishi  -->
+        <nav class="top-nav">
+                <h1>Exclusive</h1>
+               <ul class="main-menu">
+                    <li><a href="./index.html">Home</a></li> 
+                    <li><a href="./contact.html">Contact</a></li>
+                    <li><a href="./login.html">Sign up</a></li>
+                </ul>
+                <div class="search-bar">
+                    <input type="text" placeholder="What are you looking for?">
+                    <i class="bi bi-search"></i>
+                </div>
+                    <div class="user-icons">
+        <i class="bi bi-heart"></i>
+        <i class="bi bi-cart3"></i>
+        <div class="user-dropdown">
+            <button class="user-btn">
+                <i class="bi bi-person"></i>
+            </button>
+            
+            <div class="drop-menu">
+                <a href="./account.html">
+                    <i class="bi bi-person"></i>
+                    Manage My Account
+                </a>
+                <a href="#order">
+                    <i class="bi bi-bag-fill"></i>
+                    My Order
+                </a>
+                <a href="#cancellations">
+                    <i class="bi bi-x-circle"></i>
+                    My Cancellations
+                </a>
+                <a href="#reviews">
+                    <i class="bi bi-star"></i>
+                    My Reviews
+                </a>
+                <a href="#logout">
+                    <i class="bi bi-box-arrow-left"></i>
+                    Logout
+                </a>
+            </div>
+        </div>
+    </div>
+    </nav> <hr>
+    <!-- header qismi tugashi  -->
+
+     <nav class="breadcrumb">
+    <a href="./index.html" class="breadcrumb-item">Home</a>
+    <span>/</span>
+    <a href="./own.html" class="breadcrumb-item active">Cart</a>
+    </nav>
+
+      
+    
+    <table class="tb">
+        <thead>
+            <tr>
+                <td>Product</td>
+                <td>Price</td>
+                <td>Quantity</td>
+                <td>Subtotal</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="trow">
+                <td>
+                    <img src="./assets/LCD_Manitor.png" alt="LCD Monitor">
+                </td>
+                <td>$650</td>
+                <td><input type="number" value="1" class="cty"></td>
+                <td class="Subtotal">$650</td>
+            </tr>
+            <tr class="trow2">
+                <td class="cart">
+                    <img src="./assets/Gamepad-Cart-Small.png" alt="H1 Gamepad">
+                    <td>$550</td>
+                    <td><input type="number" value="2" class="cty"></td>
+                    <td class="Subtotal">$1100</td>
+                </td>
+            </tr>
+    </tbody>
+    </table>
+
+    <div class="header">
+    <a href="#"  id="btn" class="btn1">Return to shop</a>
+    <button id="btn1" class="btn1">Update cart</button>
+  </div>
+
+  <div class="contain">
+    <div class="left">
+      <form>
+        <input type="text" placeholder="Coupon Code" required />
+        <button class="btn2" type="submit">Apply Coupon</button>
+      </form>
+    </div>
+    <div class="carttotal">
+      <h3>Cart Total</h3>
+      <p>Subtotal:<span>$1750</span></p>
+      <hr />
+      <p>Shipping:<span>Free</span></p>
+      <hr />
+      <p>Total:<span>$1750</span></p>
+      <button class="btn3">Process to checkout</button>
+    </div>
+  </div>
+
+</body>
+</html>

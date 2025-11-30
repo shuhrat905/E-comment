@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flash Sales</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="flash-sales.css">
+</head>
+<body>
+    <div class="flash-sales">
+        <div class="flash-sales__header">
+            <div class="flash-sales__top">
+                <div class="flash-sales__label">
+                    <div class="label-icon"></div>
+                    <span class="label-text">Today's</span>
+                </div>
+            </div>
+
+            <div class="flash-sales__title-section">
+                <h1 class="flash-sales__title">Flash Sales</h1>
+
+                <div class="flash-sales__timer">
+                    <div class="timer-unit">
+                        <div class="timer-label">Days</div>
+                        <div class="timer-value" id="days">03</div>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-unit">
+                        <div class="timer-label">Hours</div>
+                        <div class="timer-value" id="hours">23</div>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-unit">
+                        <div class="timer-label">Minutes</div>
+                        <div class="timer-value" id="minutes">19</div>
+                    </div>
+                    <div class="timer-separator">:</div>
+                    <div class="timer-unit">
+                        <div class="timer-label">Seconds</div>
+                        <div class="timer-value" id="seconds">56</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flash-sales__controls">
+                <button class="control-btn prev-btn">
+                    <div class="btn-circle"></div>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="control-btn next-btn">
+                    <div class="btn-circle"></div>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="flash-sales__carousel">
+            <div class="carousel-wrapper">
+                <div class="products-scroll" id="productsScroll">
+                    <!-- Product cards will be inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <div class="flash-sales__footer">
+            <button class="view-all-btn">View All Products</button>
+        </div>
+    </div>
+
+    <!-- Browse By Category Section -->
+    <div class="categories-section">
+        <div class="categories-header">
+            <div class="categories-top">
+                <div class="label-icon"></div>
+                <span class="label-text">Categories</span>
+            </div>
+
+            <div class="categories-title-section">
+                <h2 class="categories-title">Browse By Category</h2>
+
+                <div class="categories-controls">
+                    <button class="control-btn cat-prev-btn">
+                        <div class="btn-circle"></div>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="control-btn cat-next-btn">
+                        <div class="btn-circle"></div>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="categories-carousel">
+            <div class="categories-scroll" id="categoriesScroll">
+                <!-- Categories will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Best Selling Products Section -->
+    <div class="best-selling-section">
+        <div class="best-selling-header">
+            <div class="section-top">
+                <div class="label-icon"></div>
+                <span class="label-text">This Month</span>
+            </div>
+
+            <div class="best-selling-title-section">
+                <h2 class="best-selling-title">Best Selling Products</h2>
+                <button class="view-all-btn">View All</button>
+            </div>
+        </div>
+
+        <div class="best-selling-grid" id="bestSellingGrid">
+            <!-- Best selling products will be inserted here -->
+        </div>
+    </div>
+
+    <!-- Promo Banner Section -->
+    <div class="promo-banner">
+        <div class="promo-banner-content">
+            <div class="promo-left">
+                <span class="promo-label">Categories</span>
+                <h2 class="promo-title">Enhance Your<br>Music Experience</h2>
+                
+                <div class="promo-timer">
+                    <div class="promo-timer-unit">
+                        <div class="promo-timer-value" id="promoDays">23</div>
+                        <div class="promo-timer-label">Hours</div>
+                    </div>
+                    <div class="promo-timer-unit">
+                        <div class="promo-timer-value" id="promoHours">05</div>
+                        <div class="promo-timer-label">Days</div>
+                    </div>
+                    <div class="promo-timer-unit">
+                        <div class="promo-timer-value" id="promoMinutes">59</div>
+                        <div class="promo-timer-label">Minutes</div>
+                    </div>
+                    <div class="promo-timer-unit">
+                        <div class="promo-timer-value" id="promoSeconds">35</div>
+                        <div class="promo-timer-label">Seconds</div>
+                    </div>
+                </div>
+
+                <button class="buy-now-btn">Buy Now!</button>
+            </div>
+
+            <div class="promo-right">
+                <img src="image copy 8.png" alt="Headphones" class="promo-image">
+            </div>
+        </div>
+    </div>
+
+    <!-- Explore Our Products Section -->
+    <div class="explore-section">
+        <div class="explore-header">
+            <div class="section-top">
+                <div class="label-icon"></div>
+                <span class="label-text">Our Products</span>
+            </div>
+
+            <div class="explore-title-section">
+                <h2 class="explore-title">Explore Our Products</h2>
+
+                <div class="explore-controls">
+                    <button class="control-btn explore-prev-btn">
+                        <div class="btn-circle"></div>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button class="control-btn explore-next-btn">
+                        <div class="btn-circle"></div>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="explore-grid" id="exploreGrid">
+            <!-- Explore products will be inserted here -->
+        </div>
+
+        <div class="explore-footer">
+            <button class="view-all-btn">View All Products</button>
+        </div>
+    </div>
+
+    <script src="flash-sales.js"></script>
+</body>
+</html>
